@@ -18,7 +18,7 @@ export default function Hero() {
       id="inicio"
       className="relative mx-auto flex min-h-screen w-full max-w-6xl flex-col items-center justify-center px-5 py-24 sm:px-8"
     >
-      <div className="grid w-full items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
+      <div className="grid w-full grid-cols-1 items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
         {/* Left: copy */}
         <div>
           <motion.div

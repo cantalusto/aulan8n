@@ -59,7 +59,7 @@ export default function TestActivate() {
             Em modo teste, o webhook só funciona enquanto você clica em “Listen”.
             Pra rodar 24h por dia:
           </p>
-          <div className="grid gap-4 sm:grid-cols-2">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <div className="rounded-xl bg-black/20 p-4">
               <div className="mb-1 flex items-center gap-2 font-semibold text-white">
                 <span className="flex h-6 w-6 items-center justify-center rounded-full bg-n8n/20 text-xs text-n8n">1</span>

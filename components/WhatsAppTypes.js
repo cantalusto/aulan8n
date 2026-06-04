@@ -43,7 +43,7 @@ export default function WhatsAppTypes() {
         sub="Existe o WhatsApp de sempre, o Business e a API. É na API que os bots vivem — e dentro dela temos a oficial (Meta) e as não-oficiais."
       />
 
-      <div className="mb-12 grid gap-5 md:grid-cols-3">
+      <div className="mb-12 grid grid-cols-1 gap-5 md:grid-cols-3">
         {types.map((t, i) => (
           <motion.div
             key={t.name}
@@ -74,7 +74,7 @@ export default function WhatsAppTypes() {
               Oficial (Meta, cara e burocrática) ou não-oficiais 👇
             </span>
           </div>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {apis.map((a, i) => (
               <motion.div
                 key={a.name}

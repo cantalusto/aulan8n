@@ -180,7 +180,7 @@ export default function Requirements() {
 
               {/* body */}
               <div className="max-h-[60vh] overflow-y-auto p-6 sm:p-7">
-                <div className="grid gap-6 md:grid-cols-2">
+                <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
                   <Group
                     title="Contas que você vai criar"
                     badge="grátis"
@@ -214,7 +214,7 @@ export default function Requirements() {
                     Seu progresso fica salvo neste navegador.
                   </span>
                   <a
-                    href="#ambiente"
+                    href="#inicio"
                     onClick={() => setOpen(false)}
                     className={`flex items-center justify-center gap-2 rounded-full px-5 py-2.5 font-semibold transition hover:scale-[1.03] ${
                       allDone
@@ -222,7 +222,7 @@ export default function Requirements() {
                         : "bg-gradient-to-r from-n8n to-violet-600 text-white"
                     }`}
                   >
-                    {allDone ? "Tudo pronto, bora! 🚀" : "Ir para o setup"}
+                    {allDone ? "Iniciar aula 🚀" : "Iniciar aula"}
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
                   </a>
                 </div>

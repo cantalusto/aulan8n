@@ -38,7 +38,7 @@ export default function Concepts() {
         </div>
       </Reveal>
 
-      <div className="mb-8 grid gap-6 lg:grid-cols-[1fr_1.2fr]">
+      <div className="mb-8 grid grid-cols-1 gap-6 lg:grid-cols-[1fr_1.2fr]">
         <Reveal>
           <Card className="h-full">
             <p className="text-lg leading-relaxed text-white/70">
@@ -67,7 +67,7 @@ export default function Concepts() {
             <div className="mb-4 text-sm font-semibold uppercase tracking-widest text-white/40">
               Anatomia de uma chamada
             </div>
-            <div className="grid gap-3">
+            <div className="grid grid-cols-1 gap-3">
               {apiParts.map((p, i) => (
                 <motion.div
                   key={p.k}
@@ -147,7 +147,7 @@ export default function Concepts() {
         </p>
       </Reveal>
 
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {containers.map((c, i) => (
           <motion.div
             key={c.name}

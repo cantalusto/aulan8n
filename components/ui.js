@@ -94,7 +94,7 @@ export function CodeBlock({ children, lang = "bash", title }) {
           {copied ? "Copiado!" : "Copiar"}
         </button>
       </div>
-      <pre className="overflow-x-auto p-4 text-sm leading-relaxed">
+      <pre className="overflow-x-auto whitespace-pre-wrap break-words p-4 text-sm leading-relaxed">
         <code className="font-mono text-[#e6e6f0]">
           {lang === "bash" && <span className="select-none text-n8n">$ </span>}
           {code}

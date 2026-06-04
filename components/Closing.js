@@ -28,7 +28,7 @@ export default function Closing() {
       />
 
       {/* what you learned */}
-      <div className="mb-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mb-12 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {learned.map((l, i) => (
           <motion.div
             key={l}
@@ -60,7 +60,7 @@ export default function Closing() {
       <Reveal>
         <h3 className="mb-5 text-xl font-bold text-white">Próximos passos</h3>
       </Reveal>
-      <div className="mb-16 grid gap-4 sm:grid-cols-3">
+      <div className="mb-16 grid grid-cols-1 gap-4 sm:grid-cols-3">
         {next.map((n, i) => (
           <motion.div
             key={n.title}
